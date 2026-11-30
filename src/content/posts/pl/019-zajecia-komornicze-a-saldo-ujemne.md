@@ -4,7 +4,7 @@ pubDatetime: 2026-11-30T12:16:00Z
 title: "Zajęcia komornicze a saldo ujemne: dlaczego saldo rzeczywiste bywa mylące?"
 slug: zajecia-komornicze-a-saldo-ujemne
 featured: false
-draft: true
+draft: false
 tags:
   - core-banking
   - system-analysis
