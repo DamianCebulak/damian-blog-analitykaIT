@@ -1,6 +1,6 @@
 ---
 author: Damian Cebulak
-pubDatetime: 2026-11-30T12:16:00+01:00
+pubDatetime: 2026-11-30T12:16:00Z
 title: "Zajęcia komornicze a saldo ujemne: dlaczego saldo rzeczywiste bywa mylące?"
 slug: zajecia-komornicze-a-saldo-ujemne
 featured: false
