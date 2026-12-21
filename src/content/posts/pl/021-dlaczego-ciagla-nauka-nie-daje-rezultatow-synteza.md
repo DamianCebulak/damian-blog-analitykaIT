@@ -65,6 +65,13 @@ Nie ma jednej uniwersalnej metody, ale u mnie najlepiej sprawdza się **proces i
 
 Ten ostatni punkt szczególnie polecam. Cykliczne spisywanie własnych wniosków ma u mnie przede wszystkim cel praktyczny – to mój sposób na ostateczne poukładanie i sprawdzenie wiedzy. Samo płynne opisanie tematu bez żargonu jeszcze nie gwarantuje głębi rozumienia (łatwo wtedy o ładnie brzmiące, ale błędne uproszczenie). Dopiero gdy potrafisz coś jasno opisać i wyjaśnić, a potem wskazać, gdzie ten opis przestaje działać, wiesz, że naprawdę rozumiesz zagadnienie.
 
+## Jak robić syntezę w praktyce?
+
+![Schemat iteracyjnego procesu nauki i syntezy wiedzy](/assets/021-schemat-nauki.jpg)
+
+Nie ma jednej uniwersalnej metody, ale u mnie najlepiej sprawdza się **proces iteracyjny**...
+
+
 ---
 
 ## Podsumowanie
