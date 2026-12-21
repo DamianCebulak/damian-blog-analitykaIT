@@ -1,6 +1,6 @@
 ---
 author: Damian Cebulak
-pubDatetime: 2026-12-21T14:00:00Z
+pubDatetime: 2026-12-21T11:00:00Z
 title: "Dlaczego ciągła nauka nie daje rezultatów? O potrzebie syntezy w świecie nadmiaru"
 slug: dlaczego-ciagla-nauka-nie-daje-rezultatow-synteza
 draft: false
