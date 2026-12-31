@@ -4,9 +4,10 @@ pubDatetime: 2026-12-31T09:30:00Z
 title: "Batch, pliki i fizyka danych: kiedy nowoczesna architektura potrzebuje kontraktu przepustowości"
 slug: batch-pliki-fizyka-danych-eda
 featured: false
-draft: true
+draft: false
 tags: ["software-architecture", "core-banking", "legacy-systems", "event-driven", "system-analysis"]
 description: "Czy w dobie Event-Driven Architecture nadal jest miejsce na interfejsy plikowe? O budżecie SLA, ukrytym batchu w zdarzeniach i pliku jako kontrakcie przepustowości."
+language: pl
 ---
 
 Architektura systemu zawsze jest przemyślanym, świadomym doborem najlepszych wzorców do konkretnego problemu i domeny. Nie jest listą odhaczonych trendów ani zbiorem diagramów, które najlepiej wyglądają na slajdzie.
