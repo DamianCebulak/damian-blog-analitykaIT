@@ -83,6 +83,8 @@ W praktyce oznacza to prostą regułę: strumienie i projekcje przyspieszają re
 
 Powyższe trzy perspektywy to nie wszystko. Każda z nich powinna komunikować się z rdzeniem (*single source of truth*), gdzie księgowane są operacje.
 
+![Trzy warstwy architektury: API synchroniczne, Event-Driven oraz Plik/Batch komunikujące się ze wspólnym rdzeniem Single Source of Truth](/assets/022-warstwy-architektury-core-banking.jpg)
+
 ## Podsumowanie
 
 Dojrzała architektura nie polega ani na bezrefleksyjnym wyrzucaniu plików w imię mody na rozproszenie, ani na trzymaniu się ich z przyzwyczajenia. Chodzi o dopasowanie kontraktu do fizyki danych i domeny, tak aby tam, gdzie liczy się wolumen i zamknięcie okresu, technologia pomagała utrzymać porządek, zamiast go utrudniać.
