@@ -85,5 +85,3 @@ Powyższe trzy perspektywy to nie wszystko. Każda z nich powinna komunikować s
 ## Podsumowanie
 
 Dojrzała architektura nie polega ani na bezrefleksyjnym wyrzucaniu plików w imię mody na rozproszenie, ani na trzymaniu się ich z przyzwyczajenia. Chodzi o dopasowanie kontraktu do fizyki danych i domeny, tak aby tam, gdzie liczy się wolumen i zamknięcie okresu, technologia pomagała utrzymać porządek, zamiast go utrudniać.
-
-Gdzie w Waszych systemach stawiacie dziś granicę między synchronicznym API lub strumieniem zdarzeń a świadomym przetwarzaniem wsadowym?
